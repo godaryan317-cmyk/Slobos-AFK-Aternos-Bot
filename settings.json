@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "AFK bot",
   "bot-account": {
-    "username": "Slobot00",
-    "password": "",
+    "username": "kebab",
+    "password": "Kebab123",
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "mysterious.play.hosting",
+    "port": 25988,
     "version": "",
     "try-creative": false
   },
